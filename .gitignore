@@ -1,0 +1,8 @@
+.belo_oauth.json
+pagos.json
+budget_state.json
+audit.jsonl
+fixtures/
+*.tmp
+__pycache__/belo_agent.cpython-313.pyc
+__pycache__/belo_auth.cpython-313.pyc
